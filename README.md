@@ -1,23 +1,51 @@
 # AI Safety Evaluation Toolkit
 
 ## Overview
-This project is a lightweight experimental toolkit for analyzing language model behavior under different input conditions. It focuses on evaluating prompt sensitivity, hallucination tendencies, and response consistency.
-
-The goal is to build intuition for how language models behave, which is an important part of AI safety research.
+This project is a lightweight experimental toolkit designed to explore language model behavior under different input conditions. It focuses on evaluating prompt sensitivity, hallucination-like behavior, and uncertainty patterns in model responses.
 
 ---
 
-## What this project does
-- Tests how model outputs change with small prompt variations
-- Observes uncertainty vs overconfidence patterns
-- Provides a simple framework for behavior evaluation
+## Motivation
+As AI systems become more capable and widely deployed, understanding their failure modes and response behavior is increasingly important. This project provides a structured way to observe and reason about such behaviors at a small experimental scale.
 
 ---
 
-## Why this matters
-As AI systems become more capable, understanding their reliability and failure modes is essential. This project provides a small but structured approach to studying those behaviors.
+## Features
+- Prompt sensitivity simulation
+- Uncertainty vs overconfidence classification
+- Simple behavioral response evaluation framework
+- Lightweight and extensible Python design
 
 ---
 
-## Scope
-This is an early-stage experimental project intended for learning and research exploration in AI safety and model evaluation.
+## Methodology
+The toolkit simulates model responses across different behavioral categories (uncertain, confident, balanced) and evaluates how responses vary across a fixed set of prompts.
+
+---
+
+## Relevance to AI Safety
+This project relates to key AI safety areas such as:
+- Model reliability
+- Hallucination detection
+- Behavioral consistency
+- Evaluation methodology
+
+---
+
+## Limitations
+- Uses simulated responses instead of real LLM API calls
+- No statistical scoring system yet
+- Small-scale experimental setup
+
+---
+
+## Future Work
+- Integration with real LLM APIs
+- Quantitative evaluation metrics
+- Larger benchmark datasets
+- Automated scoring system for hallucination detection
+
+---
+
+## Author
+Independent Computer Science graduate exploring AI safety and language model evaluation.
